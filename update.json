@@ -1,16 +1,16 @@
 {
-  "versionCode": 27,
-  "versionName": "1.0.26",
-  "apkUrl": "https://github.com/tecmutts/tecmutts-EZTV-releases/releases/download/v1.0.26/EZTV.apk",
-  "sha256": "bde63ade7a66de3e16f74d7c6b0cd3029f97e781740b6efe1055b4de53df9087",
+  "versionCode": 28,
+  "versionName": "1.0.27",
+  "apkUrl": "https://github.com/tecmutts/tecmutts-EZTV-releases/releases/download/v1.0.27/EZTV.apk",
+  "sha256": "9dc99064302429c8e3244443b8dd5d40872609d2165b231c67a2161b18db3600",
   "apkUrls": {
-    "arm64-v8a": "https://github.com/tecmutts/tecmutts-EZTV-releases/releases/download/v1.0.26/EZTV-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/tecmutts/tecmutts-EZTV-releases/releases/download/v1.0.26/EZTV-armeabi-v7a.apk"
+    "arm64-v8a": "https://github.com/tecmutts/tecmutts-EZTV-releases/releases/download/v1.0.27/EZTV-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/tecmutts/tecmutts-EZTV-releases/releases/download/v1.0.27/EZTV-armeabi-v7a.apk"
   },
   "sha256ByAbi": {
-    "arm64-v8a": "865170f704f3753bec412e5f73b947ac9d49df2145d634bd03f65947f45da128",
-    "armeabi-v7a": "1fc1e4b1f81bc3096b636c41daa754d262c489134a2d80494483dff7c2359094"
+    "arm64-v8a": "6442de2f54b6c4e1f622491abbe680a1a857c6afe2fdd46b66b05f37db9e8272",
+    "armeabi-v7a": "70d2bfc75b783b9444cb66940b3e995033fb7114c6a929779f790345ef8fc377"
   },
-  "releaseNotes": "Updated server address, Multiscreen channel selector and tile controls with Dashboard shortcut and recently watched channels, faster startup/EPG sync, playback and Fire TV audio fixes, and hardened ABI-split auto-updater.",
+  "releaseNotes": "Fixed D-pad navigation in Movies and Series so you can scroll straight through categories and posters without needing an extra Center press, plus initial focus on the active category and startup loading reliability.",
   "forceUpdate": false
 }
