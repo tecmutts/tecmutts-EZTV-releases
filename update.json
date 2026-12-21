@@ -1,7 +1,16 @@
 {
-    "versionCode": 26,
-    "versionName": "1.0.25",
-    "apkUrl": "https://github.com/tecmutts/tecmutts-EZTV-releases/releases/latest/download/EZTV.apk",
-    "releaseNotes": "Fix the extra black screen when returning from Live TV categories to Home. Stop the flashing guide notification when guide updates finish, while keeping it active during real background updates.",
-    "forceUpdate": false
+  "versionCode": 27,
+  "versionName": "1.0.26",
+  "apkUrl": "https://github.com/tecmutts/tecmutts-EZTV-releases/releases/download/v1.0.26/EZTV.apk",
+  "sha256": "bde63ade7a66de3e16f74d7c6b0cd3029f97e781740b6efe1055b4de53df9087",
+  "apkUrls": {
+    "arm64-v8a": "https://github.com/tecmutts/tecmutts-EZTV-releases/releases/download/v1.0.26/EZTV-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/tecmutts/tecmutts-EZTV-releases/releases/download/v1.0.26/EZTV-armeabi-v7a.apk"
+  },
+  "sha256ByAbi": {
+    "arm64-v8a": "865170f704f3753bec412e5f73b947ac9d49df2145d634bd03f65947f45da128",
+    "armeabi-v7a": "1fc1e4b1f81bc3096b636c41daa754d262c489134a2d80494483dff7c2359094"
+  },
+  "releaseNotes": "Updated server address, Multiscreen channel selector and tile controls with Dashboard shortcut and recently watched channels, faster startup/EPG sync, playback and Fire TV audio fixes, and hardened ABI-split auto-updater.",
+  "forceUpdate": false
 }
